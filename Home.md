@@ -13,3 +13,6 @@ Welcome to the Linset wiki!
 * sudo apt install python3-pip -y
 * sudo apt-get install libpcap-dev
 * sudo apt-get install python2.7-dev libssl-dev zlib1g-dev libpcap-dev
+* git clone https://github.com/JPaulMora/Pyrit.git
+* sudo python3 setup.py build
+* sudo python3 setup.py install
