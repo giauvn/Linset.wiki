@@ -11,3 +11,4 @@ Welcome to the Linset wiki!
 * sudo apt install -y mdk3
 * sudo apt install php-cgi -y
 * sudo apt install python3-pip -y
+* sudo apt-get install pyrit -y
