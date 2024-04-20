@@ -8,3 +8,5 @@ Welcome to the Linset wiki!
 * sudo apt-get install hostapd -y
 * sudo apt install lighttpd -y
 * sudo apt install macchanger -y
+* sudo apt install -y mdk3 pyrit python 
+* sudo apt-get install php5-cgi -y
