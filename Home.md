@@ -16,3 +16,5 @@ Welcome to the Linset wiki!
 * git clone https://github.com/JPaulMora/Pyrit.git
 * sudo python3 setup.py build
 * sudo python3 setup.py install
+* sudo apt-get update
+* sudo apt-get install python3
