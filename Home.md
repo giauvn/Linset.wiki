@@ -1,9 +1,9 @@
 Welcome to the Linset wiki!
 * sudo apt update
 * sudo apt upgrade
-* sudo apt install git
-* sudo apt install aircrack-ng
-* sudo apt-get install curl
-* sudo apt-get install isc-dhcp-server
-* sudo apt-get install hostapd
-
+* sudo apt install git -y
+* sudo apt install aircrack-ng -y
+* sudo apt-get install curl -y
+* sudo apt-get install isc-dhcp-server -y
+* sudo apt-get install hostapd -y
+* sudo apt install lighttpd -y
