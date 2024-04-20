@@ -11,4 +11,5 @@ Welcome to the Linset wiki!
 * sudo apt install -y mdk3
 * sudo apt install php-cgi -y
 * sudo apt install python3-pip -y
-* git clone https://github.com/hacker3983/pyrit-installer && cd pyrit-installer && sudo bash install.sh
+* sudo apt-get install libpcap-dev
+* sudo apt-get install python2.7-dev libssl-dev zlib1g-dev libpcap-dev
