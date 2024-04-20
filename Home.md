@@ -7,3 +7,4 @@ Welcome to the Linset wiki!
 * sudo apt-get install isc-dhcp-server -y
 * sudo apt-get install hostapd -y
 * sudo apt install lighttpd -y
+* sudo apt install macchanger -y
