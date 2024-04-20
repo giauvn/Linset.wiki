@@ -1,6 +1,7 @@
 Welcome to the Linset wiki!
 * sudo apt update
 * sudo apt upgrade
+* sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev libsqlite3-dev wget libbz2-dev
 * sudo apt install git -y
 * sudo apt install aircrack-ng -y
 * sudo apt-get install curl -y
