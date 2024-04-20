@@ -18,4 +18,9 @@ Welcome to the Linset wiki!
 * sudo python3 setup.py build
 * sudo python3 setup.py install
 * sudo apt-get update
-* sudo apt-get install python3
+* wget https://www.python.org/ftp/python/3.8.0/Python-3.8.0.tgz
+* tar -xf Python-3.8.0.tgz
+* cd Python-3.8.0
+* ./configure --enable-optimizations
+* make -j 8
+* sudo make altinstall
